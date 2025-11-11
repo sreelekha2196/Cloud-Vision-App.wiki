@@ -1,4 +1,4 @@
-# Demonstration
+# Web App Demonstration
 
 ## App in Action
 
