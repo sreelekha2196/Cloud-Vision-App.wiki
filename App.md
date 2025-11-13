@@ -27,6 +27,4 @@ URL: `https://cloud-vision-app-477903.uw.r.appspot.com/`
 ## Notes
 - The app stores uploaded images temporarily for processing only
 - Images are not saved or retained after analysis
-- Results depend on the quality and clarity of the uploaded image
-- The app works best with clear, well-lit images
 
