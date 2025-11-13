@@ -1,7 +1,5 @@
 # Web App Demonstration
 
-## App in Action
-
 This page shows the Cloud Vision App working end-to-end with screenshots.
 
 ## Before: Upload Form
