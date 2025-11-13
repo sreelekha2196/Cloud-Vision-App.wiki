@@ -1,6 +1,6 @@
 ## Project Overview
 
-The **Cloud Vision App** is a full-stack web application that demonstrates cloud computing, API integration, and modern web development practices. It uses Google Cloud Vision API to automatically detect and label objects in uploaded images.
+The **Cloud Vision App** is a web application that uses Google Cloud Vision API to automatically detect and label objects in uploaded images.
 
 ---
 
