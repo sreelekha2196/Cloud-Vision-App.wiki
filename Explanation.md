@@ -395,34 +395,7 @@ npm start
 
 ---
 
-## Best Practices Implemented
 
-✅ **Error Handling**: Try-catch blocks for API calls  
-✅ **Security**: Credentials excluded from Git (.gitignore)  
-✅ **Scalability**: Uses GAE for auto-scaling  
-✅ **Code Organization**: Separate concerns (frontend/backend)  
-✅ **Documentation**: Clear comments and README  
-✅ **Environment Config**: Uses PORT environment variable  
-✅ **Modern JavaScript**: ES6 modules, async/await  
 
----
 
-## Potential Improvements
 
-- Add image preview before upload
-- Display uploaded image with results
-- Add file size validation (client-side)
-- Implement caching for identical images
-- Add support for URL-based image uploads
-- Create admin dashboard for analytics
-- Add rate limiting to prevent abuse
-- Implement user authentication
-- Store results in database for history
-- Add more Vision API features (OCR, face detection, etc.)
-
----
-
-For more information, visit:
-- [GitHub Repository](https://github.com/sreelekha2196/Cloud-Vision-App)
-- [App Link](https://cloud-vision-app-477903.uw.r.appspot.com/)
-- [Google Cloud Vision Docs](https://cloud.google.com/vision/docs)
